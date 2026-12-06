@@ -1,0 +1,36 @@
+# config.example
+#
+# This file lists the details the owner gives the team. It is a TEMPLATE.
+# NEVER put real values in this repo. Fill these in as notes in Grok Bot memory
+# (or in a private copy that is not in this repo). Keep secrets out of every file.
+#
+# Format: NAME=example   # who uses it, and whether it is a secret
+
+# --- The business ---
+BUSINESS_NAME={{BUSINESS_NAME}}              # shown in names, drafts and invoices
+BUSINESS_SHORT_NAME={{BUSINESS_SHORT_NAME}}  # short form used in bot names
+BUSINESS_TYPE={{BUSINESS_TYPE}}              # for example: florist, caterer, studio
+TIME_ZONE={{TIME_ZONE}}                      # for example: America/New_York (used by routines)
+OWNER_NAME={{OWNER_NAME}}                    # what the bots call the owner
+
+# --- The team ---
+TEAM_ROOM_NAME={{TEAM_ROOM_NAME}}            # the Grok Bot group chat all bots share
+MANAGER_BOT_NAME={{MANAGER_BOT_NAME}}        # the Manager bot's profile name
+BOT_NAME={{BOT_NAME}}                        # this bot's own profile name
+REPO_URL={{REPO_URL}}                        # the link the owner gives each bot
+
+# --- LoadedOS (not secret) ---
+LOADEDOS_URL={{LOADEDOS_URL}}                # web address, no trailing slash
+LOADEDOS_API_URL={{LOADEDOS_URL}}/api        # derived
+LOADEDOS_MCP_URL={{LOADEDOS_URL}}/api/mcp    # derived: the connection address
+BUSINESS_ID={{BUSINESS_ID}}                  # number; a bot can read it from the connection
+
+# --- Owner contacts (for drafts only; keep out of the repo) ---
+OWNER_EMAIL={{OWNER_EMAIL}}                  # personal data: notes only, never committed
+ACCOUNTANT_NAME={{ACCOUNTANT_NAME}}          # optional
+APPROVAL_LIMIT={{APPROVAL_LIMIT}}            # the amount above which an entry waits for the owner
+
+# --- SECRETS: never written here, never in chat ---
+# LOADEDOS_KEY    -> enter in Grok Bot's masked secret field (a key that starts with lh_)
+# Gmail, Slack, Canva and other logins -> sign in on Grok Bot's connect cards
+# Anything with a password, token, card or bank number -> Grok Bot secure form or vault

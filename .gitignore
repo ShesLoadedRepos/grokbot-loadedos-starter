@@ -1,0 +1,9 @@
+# Never commit real values
+.env
+.env.*
+*.key
+*.pem
+secrets*
+credentials*
+BUSINESS-PROFILE.md
+.DS_Store
